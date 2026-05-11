@@ -1,0 +1,34 @@
+name: KMP Shared Module
+
+on:
+
+  push:
+
+    branches:
+      - main
+
+jobs:
+
+  shared-build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout Code
+
+        uses: actions/checkout@v4
+
+      - name: Setup JDK
+
+        uses: actions/setup-java@v4
+
+        with:
+
+          distribution: temurin
+
+          java-version: 17
+
+      - name: Build Shared Module
+
+        run: ./gradlew shared:assemble
