@@ -13,3 +13,48 @@
 .externalNativeBuild
 .cxx
 local.properties
+# Gradle
+.gradle/
+build/
+
+# Android
+local.properties
+captures/
+.cxx/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+
+# Environment
+.env
+
+# Firebase
+google-services.json
+
+# KMP
+shared/build/
+
+# iOS
+DerivedData/
+
+# APK
+*.apk
+
+# Keystore
+*.jks
+*.keystore
